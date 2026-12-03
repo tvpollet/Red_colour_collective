@@ -1,0 +1,425 @@
+---
+title: "Seeing red? Does wearing red help you win a fight?"
+author: "Prof. Thomas Pollet, Northumbria University (thomas.pollet@northumbria.ac.uk)"
+date: today
+date-format: long
+format:
+  revealjs:
+    theme: thesis_theme.scss
+    logo: NU2.png
+    slide-number: true
+    highlight-style: github
+    code-line-numbers: true
+    footer: "[Disclaimer](http://tvpollet.github.io/disclaimer)"
+    link-external-newwindow: true
+bibliography:
+  - red_refs.bib
+csl: evolution-and-human-behavior.csl
+---
+
+## Outline
+
+* Red corner, blue corner: a puzzle
+
+* A detour via romance: 'romantic red'
+
+* Back in the ring: what happens with thousands of fights?
+
+---
+
+## Red corner, blue corner
+
+* In Olympic boxing, taekwondo, and wrestling, fighters are **assigned** red or blue.
+
+. . .
+
+* **Quick poll**: hands up if you think the fighter in **red** wins more often...
+
+. . .
+
+* ... and hands up for **blue**? 
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Olanda_Anderson_%28Red%29_tries_to_land_a_punch_against_Rudolf_Kraj%2C_2000.jpg/960px-Olanda_Anderson_%28Red%29_tries_to_land_a_punch_against_Rudolf_Kraj%2C_2000.jpg){fig-alt="Olympic boxing bout: a boxer in a red vest and red headguard throws a punch at an opponent in blue, who ducks; a ringside judge watches on the right." fig-align="center" width="450"}
+
+::: {.muted style="text-align: center;"}
+Sydney 2000 Olympic boxing. Image: [TSgt Robert Whitehead, U.S. Air Force](https://commons.wikimedia.org/wiki/File:Olanda_Anderson_(Red)_tries_to_land_a_punch_against_Rudolf_Kraj,_2000.jpg), public domain, via Wikimedia Commons.
+:::
+
+::: {.notes}
+Get the audience involved straight away. Most people will go for red. Key point: colour is assigned by the organisers, not chosen by the fighter, so it works like a natural experiment.
+:::
+
+---
+
+## Meet Stijn
+
+:::: {.columns}
+::: {.column width="40%"}
+![](stijn-e1592294591986-506x506.png){fig-alt="Portrait photo of Stijn Peperkoorn." fig-align="center" width="300"}
+:::
+::: {.column width="60%"}
+* **Leonard 'Stijn' Peperkoorn**, student at the time with me @ VU Amsterdam.
+
+. . .
+
+* Stijn drove this line of work: from Mixed Martial Arts (MMA) [@Pollet2013] to Romantic Relationships [@Peperkoorn2016; @Pollet2019] to the Olympics [@Peperkoorn2024].
+
+. . .
+
+* The Olympics paper was a team effort with **Russell Hill** and **Robert Barton** (Durham): the scientists behind the *original* red advantage finding!
+:::
+::::
+
+::: {.notes}
+Original authors joined us to test their own finding... .
+:::
+
+---
+
+## Why red? Animal stories... .
+
+* In many animals, red can signal **dominance** and fighting ability.
+
+. . .
+
+* Male mandrills with brighter red colouring tend to be the dominant ones; males that rise to top rank get **redder** [@SetchellDixson2001; @SetchellWickings2005].
+
+. . .
+
+* Idea: humans might also respond to red as a **threat signal** [@HillBarton2005].
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Mandrill_face_%289075805380%29.jpg/960px-Mandrill_face_%289075805380%29.jpg){fig-alt="Close-up of a young mandrill's face: grey-blue ridged cheeks, orange-brown eyes and olive-green fur, with no red on the nose." fig-align="center" width="225"}
+
+::: {.muted style="text-align: center;"}
+Image: [Steve Wilson](https://commons.wikimedia.org/wiki/File:Mandrill_face_(9075805380).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.
+:::
+
+::: {.notes}
+Also think of anger: a red face when angry. The evolutionary argument is that red is linked to testosterone and dominance across species.
+Mandrill red is rank-dependent and linked to testosterone; it seems to act as a 'badge of status' that lets rivals assess each other without fighting (Setchell & Wickings, 2005). When a male becomes alpha, his face and genitalia redden (Setchell & Dixson, 2001). Local link: Jo Setchell is at Durham.
+:::
+
+---
+
+## Athens 2004: A research finding goes viral!
+
+* @HillBarton2005 looked at **438** contests from the 2004 Olympics.
+
+. . .
+
+* Red won **55%** of fights; blue won **45%**.
+
+. . .
+
+* In **close** fights, red won **62%** of the time!
+
+. . .
+
+* Published in *Nature* and covered by media worldwide.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Olympic_stadium_Panathinaic_2004.JPG/960px-Olympic_stadium_Panathinaic_2004.JPG){fig-alt="The marble Panathenaic Stadium in Athens dressed for the 2004 Olympics: tiered seating, rows of flags and the Olympic rings under a clear blue sky." fig-align="center" width="340"}
+
+::: {.muted style="text-align: center;"}
+Panathenaic Stadium, Athens 2004. Image: [Dkoukoul](https://commons.wikimedia.org/wiki/File:Olympic_stadium_Panathinaic_2004.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons.
+:::
+
+::: {.notes}
+Why close fights? If two fighters are very unequal, the better one wins whatever they wear. Colour could only tip the balance when fighters are evenly matched. Close fights: decided by points - ordered by quartiles.
+:::
+
+---
+
+## Why might red help?
+
+Four possible explanations [reviewed in @Peperkoorn2024]:
+
+. . .
+
+1. **The wearer**: red makes you feel more confident.
+
+. . .
+
+2. **The opponent**: red looks threatening and intimidates.
+
+. . .
+
+3. **The referee**: judges give red slightly more points for the same performance.
+
+. . .
+
+4. **Visibility**: blue is easier to see, so its moves are easier to read.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/2008_Summer_Olympics_Taekwondo_-_Charlotte_Craig_v.Manuela_Bezzola.jpg/960px-2008_Summer_Olympics_Taekwondo_-_Charlotte_Craig_v.Manuela_Bezzola.jpg){fig-alt="Olympic taekwondo, Beijing 2008: two athletes in white face each other on a blue mat, one in a red chest protector and headguard, the other in blue, with the referee between them." fig-align="center" width="320"}
+
+::: {.muted style="text-align: center;"}
+Beijing 2008 taekwondo. Image: [Bridget Coila](https://commons.wikimedia.org/wiki/File:2008_Summer_Olympics_Taekwondo_-_Charlotte_Craig_v.Manuela_Bezzola.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons.
+:::
+
+::: {.notes}
+The referee route has had support in experiments where taekwondo referees watched videos with the colours digitally swapped. The visibility explanation is now generally seen as unconvincing.
+:::
+
+---
+
+## A detour: 'romantic red'
+
+* Red is not only about 'war'. What about **attraction**?
+
+. . .
+
+* @ElliotNiesta2008: men rated women as more attractive when pictured with **red** compared with other colours.
+
+. . .
+
+* Lady in red? This became known as the **'romantic red'** effect.
+
+![](https://upload.wikimedia.org/wikipedia/commons/1/19/French_School_-_Portrait_of_a_Lady_in_a_Red_Dress_-_B.M.852_-_Bowes_Museum.jpg){fig-alt="Oil portrait of a seated woman with powdered hair, wearing a pale pink embroidered bodice with lace cuffs, with red drapery behind her." fig-align="center" width="220"}
+
+::: {.muted style="text-align: center;"}
+*Portrait of a Lady in a Red Dress*, French School, Bowes Museum. Image: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:French_School_-_Portrait_of_a_Lady_in_a_Red_Dress_-_B.M.852_-_Bowes_Museum.jpg), public domain.
+:::
+
+::: {.notes}
+Local touch: this painting is in the Bowes Museum, Barnard Castle (County Durham).
+:::
+
+---
+
+## Romantic red: does it replicate?
+
+* We tested this in three studies: the Netherlands, the USA, and a larger repeat of a study that had found the effect [@Peperkoorn2016].
+
+. . .
+
+* In total **830 men** rated women in red, white, or black.
+
+. . .
+
+* Result: **no red effect** on attractiveness or on interest in a date.
+
+![](https://upload.wikimedia.org/wikipedia/commons/7/73/Athletes_wrestling.gif){fig-alt="Animated sequence of Muybridge photographs: two men in trunks size each other up, grapple and wrestle each other down." fig-align="center" width="175"}
+
+::: {.muted style="text-align: center;"}
+Animation: [Eadweard Muybridge](https://commons.wikimedia.org/wiki/File:Athletes_wrestling.gif), public domain, via Wikimedia Commons.
+:::
+
+::: {.notes}
+Replication crisis. Follow up meta-analysis. At best a trivially small effect... .
+:::
+
+---
+
+## Red laptops?
+
+* @Lin2014 reported that a woman seemed more attractive when shown with a **red laptop**.
+
+. . .
+
+* If true: a marketing goldmine!
+
+. . .
+
+* We ran two replications, in the **Netherlands** and **China** (481 participants) [@Pollet2019].
+
+. . .
+
+* Again: **no evidence** that red products make anyone more attractive.
+
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnZmNHlocjBhbHp0NWUweDNhZmt1cm9pN2o1NTI3a3B4NTJlb2pxNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BBe36hCWYrwQCkMAZs/giphy.gif){fig-alt="Cartoon penguin frantically trying to blow out a laptop that has burst into flames." fig-align="center" width="175"}
+
+::: {.muted style="text-align: center;"}
+GIF: [via GIPHY](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnZmNHlocjBhbHp0NWUweDNhZmt1cm9pN2o1NTI3a3B4NTJlb2pxNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BBe36hCWYrwQCkMAZs/giphy.gif)
+:::
+
+---
+
+## Back in the ring: mixed results
+
+* Our first dip into this area: in the UFC (MMA), trunk colour did **not** predict who won [@Pollet2013].
+
+. . .
+
+* Other studies: red **and** blue advantages in taekwondo; even a **blue** advantage in some wrestling and boxing data [see @Peperkoorn2024].
+
+. . .
+
+* Most studies were **small**: a few hundred fights at most.
+
+→ We needed a much bigger test.
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/ed/Athletes_boxing.gif){fig-alt="Animated sequence of Muybridge photographs: two men boxing, trading punches with gloved fists." fig-align="center" width="165"}
+
+::: {.muted style="text-align: center;"}
+Animation: [Eadweard Muybridge](https://commons.wikimedia.org/wiki/File:Athletes_boxing.gif), public domain, via Wikimedia Commons.
+:::
+
+::: {.notes}
+2013 paper: UFC: 210 fights, 61 red. If anything red lost more (27 wins out of 61 bouts... ).
+:::
+
+---
+
+## What is a meta-analysis?
+
+* One tournament is like flipping a coin a few dozen times: you can easily get 60% heads by chance.
+
+. . .
+
+* A **meta-analysis**: We combine many tournaments into one overall estimate.
+
+. . .
+
+* The more fights, the closer we should get to the **true** answer.
+
+![](https://upload.wikimedia.org/wikipedia/commons/9/93/Lawoflargenumbersanimation.gif){fig-alt="Coin-toss animation: red and blue dots stack up in two columns as tosses accumulate, while a pie chart beside them swings at first and then settles at about half red, half blue." fig-align="center" width="130"}
+
+::: {.muted style="text-align: center;"}
+The law of large numbers. Animation: [Sbyrnes321](https://commons.wikimedia.org/wiki/File:Lawoflargenumbersanimation.gif), public domain, via Wikimedia Commons.
+:::
+
+::: {.notes}
+The animation shows coin flips: the running average wobbles at first and then settles on the true value. Same logic for red wins.
+:::
+
+---
+
+## Our data
+
+* **7** Summer Olympic Games (1996–2020) and **9** World Boxing Championships (2005–2021).
+
+. . .
+
+* Boxing, taekwondo, free-style and Greco-Roman wrestling: **6,589** fights.
+
+. . .
+
+* We left out walkovers and disqualifications (colour cannot matter there).
+
+. . .
+
+* We also left out Olympic wrestling in 2016 and 2020: wrestlers no longer wore only red and blue.
+
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDR5dmp0OWV2bTE4cWlscHlzaGIxZ3B6MnNtM3d4dzZrc3IyNndraCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iZgWZISoXV4x3Ghlg1/giphy.gif){fig-alt="The Office US Sitcom clip: a man in a suit leaps on a colleague in a yellow shirt and wrestles him into a headlock in the middle of an office." fig-align="center" width="200"}
+
+::: {.muted style="text-align: center;"}
+GIF: [via GIPHY](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDR5dmp0OWV2bTE4cWlscHlzaGIxZ3B6MnNtM3d4dzZrc3IyNndraCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iZgWZISoXV4x3Ghlg1/giphy.gif)
+:::
+
+::: {.notes}
+That is roughly fifteen times as many fights as the original Athens study.
+:::
+
+---
+
+## Result 1: all fights
+
+**Red won 50.5%** of fights (95% CI: 49.3%–51.7%). Basically a coin flip.
+
+![](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-024-81373-3/MediaObjects/41598_2024_81373_Fig3_HTML.png){fig-alt="Forest plot of the proportion of fights won by red in 31 tournaments (Olympic boxing, taekwondo and wrestling, 1996 to 2020; World Boxing Championships, 2005 to 2021). Most estimates sit close to the 0.5 reference line with overlapping confidence intervals. Pooled across 6,589 fights, red won a proportion of 0.51 (95% CI 0.49 to 0.52), with little heterogeneity (I² = 5%)." fig-align="center" width="520"}
+
+::: {.muted style="text-align: center;"}
+Figure: @Peperkoorn2024, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), unmodified.
+:::
+
+::: {.notes}
+How to read it: each row is one tournament; the square is the share of red wins; the dashed line is 50%. The diamond at the bottom is the combined estimate, sitting right on 50%. The tournaments also barely differ from each other.
+:::
+
+---
+
+## Result 2: close fights
+
+* Close fights, all years: red won **51.5%**: not different from 50%.
+
+. . .
+
+* But close fights **before 2005**: red won about **56–57%** [@Peperkoorn2024] (a: quartile | b:tertile).
+
+![](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-024-81373-3/MediaObjects/41598_2024_81373_Fig2_HTML.png){fig-alt="Two forest plots of red wins in close fights at the 1996 to 2004 Olympics. Panel a, closest quartile of fights (328 fights): pooled proportion 0.56 (95% CI 0.51 to 0.61). Panel b, closest tertile (444 fights): pooled proportion 0.57 (95% CI 0.52 to 0.61). Individual tournament estimates vary widely and many intervals cross 0.5." fig-align="center" width="400"}
+
+::: {.muted style="text-align: center;"}
+Figure: @Peperkoorn2024, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Pre-2005 close fights (a: closest quartile; b: closest tertile).
+:::
+
+::: {.notes}
+This is fragile: the pre-2005 close-fight result is based on a few hundred fights, and dropping a single tournament can make it non-significant. After 2004, the effect in close fights shrank to about 52%.
+:::
+
+---
+
+## Why did red fade?
+
+1. **Everybody found out.** Knowing about an effect can change behaviour and make it disappear [@Gergen1973]. (Tentative!)
+
+. . .
+
+2. **The rules changed.** Electronic scoring in taekwondo (2012 body, 2016 head), video replay (2012), new boxing scoring and no headguards for men (2016).
+
+. . .
+
+3. **A fluke?** Possible?
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Olympic_Boxing%2C_London%2C_2012.jpg/960px-Olympic_Boxing%2C_London%2C_2012.jpg){fig-alt="The London 2012 Olympic boxing arena in darkness: a brightly lit blue ring surrounded by judges' tables, with overhead screens showing a red (ALG) versus blue (AUS) bout." fig-align="center" width="330"}
+
+::: {.muted style="text-align: center;"}
+London 2012 Olympic boxing. Image: [Nick](https://commons.wikimedia.org/wiki/File:Olympic_Boxing,_London,_2012.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.
+:::
+
+::: {.notes}
+If red worked mainly via referees, then electronic scoring would remove much of that bias.
+:::
+
+---
+
+## Take-home messages
+
+* Wearing red does **not** (or no longer) win you Olympic fights.
+
+. . .
+
+* Effects found in the lab do not always show up in the **real world**.
+
+. . .
+
+* Big claims need **big, repeated tests**. The same goes for 'romantic red'.
+
+. . .
+
+* Science updates itself: the original authors helped test their own finding.
+
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHRtMjAwMTgyamp1d2ZocWJma2dtZzA1OThldWs1dmtwM2EzZDBybSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohc1h1vy6Gtv4uOLC/giphy.gif){fig-alt="Schitt's creek clip: a man in a grey jumper waves a hand dismissively as the word 'INCORRECT' appears beneath him." fig-align="center" width="250"}
+
+::: {.muted style="text-align: center;"}
+GIF: [via GIPHY](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHRtMjAwMTgyamp1d2ZocWJma2dtZzA1OThldWs1dmtwM2EzZDBybSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohc1h1vy6Gtv4uOLC/giphy.gif)
+:::
+
+---
+
+## Any Questions?
+
+[http://tvpollet.github.io](http://tvpollet.github.io)
+
+Bluesky: [https://bsky.app/profile/tvpollet.bsky.social](https://bsky.app/profile/tvpollet.bsky.social)
+
+Paper (open access): [doi.org/10.1038/s41598-024-81373-3](https://doi.org/10.1038/s41598-024-81373-3)
+
+![](https://media.giphy.com/media/3ohzdRoOp1FUYbtGDu/giphy.gif){fig-alt="Homeland TV show clip of a woman saying, in subtitles: 'Don't ask me questions. You know I can't answer.'" fig-align="center" width="400"}
+
+---
+
+## Acknowledgements
+
+This work was driven by **Stijn Peperkoorn**. Many thanks to my co-authors Russell Hill, Robert Barton, Craig Roberts, Joanne Costello, Lotte Groeneboom, and Junhui Wu.
+
+Slides were built with [Quarto](https://quarto.org/) and [reveal.js](https://revealjs.com/). Many thanks to those building packages and supporting the [R](https://www.r-project.org/) eco-system. [Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) was used to draft and format my slides. Image sources are embedded in slide code.
+
+**You for listening!**
+
+![](https://media.giphy.com/media/10avZ0rqdGFyfu/giphy.gif){fig-alt="Film clip: a moustached man in a cowboy hat at a bowling-alley bar takes a swig from a bottle, then nods and says 'Thank you.'" fig-align="center" width="400"}
+
+---
+
+## References and further reading {.smaller .scrollable}
+
+::: {#refs}
+:::
