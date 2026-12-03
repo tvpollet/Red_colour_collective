@@ -25,6 +25,13 @@ csl: evolution-and-human-behavior.csl
 
 * Back in the ring: what happens with thousands of fights?
 
+. . .
+
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3puNXBtbjcwY3U3aGUxYXQwc3A3d2dwN29oajVxamc2djl1Ym9nbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/X8ynfaP1ZwTvTbxH1b/giphy.gif){fig-alt="A meme from Schitt's creek" fig-align="center" width="400"}
+
+::: {.muted style="text-align: center;"}
+GIF: [via GIPHY](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3puNXBtbjcwY3U3aGUxYXQwc3A3d2dwN29oajVxamc2djl1Ym9nbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/X8ynfaP1ZwTvTbxH1b/giphy.gif)
+:::
 ---
 
 ## Red corner, blue corner
